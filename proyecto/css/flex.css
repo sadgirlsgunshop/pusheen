@@ -1,0 +1,141 @@
+.menu-principal ul {
+	display: flex;
+}
+
+.menu-principal li {
+	flex: 1;
+	text-align: center;
+}
+
+.contenedor-flex {
+	background-color: var(--crema-fondo);
+	background-image: url(../images/patron-lateral.png);
+	background-repeat: repeat;
+	padding: 2rem 0;
+}
+
+.fila-principal {
+	max-width: 60rem;
+	margin: 0 auto;
+}
+
+.indice-recetas {
+	background-color: rgb(254, 242, 230);
+	padding: 1.5rem;
+	margin-bottom: 2rem;
+}
+
+.indice-recetas h2 {
+	margin-bottom: 1rem;
+}
+
+.lista-categorias {
+	list-style: disc;
+	margin-left: 1.2rem;
+}
+
+.lista-categorias > li {
+	margin-bottom: 1rem;
+	font-weight: bold;
+}
+
+.lista-categorias ul {
+	list-style: circle;
+	margin-left: 1.2rem;
+	font-weight: normal;
+	margin-top: 0.5rem;
+}
+
+.lista-categorias ul ul {
+	list-style: square;
+	font-size: 0.9rem;
+	color: #6b6b6b;
+}
+
+.lista-categorias a {
+	color: var(--acento);
+	text-decoration: underline;
+}
+
+.lista-categorias a:hover {
+	text-decoration: none;
+}
+
+.galeria-recetas {
+	margin-bottom: 2rem;
+}
+
+.fila-recetas {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1.5rem;
+}
+
+.tarjeta-receta {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	flex: 1 1 calc(33.333% - 1rem);
+	background-color: rgb(254, 242, 230);
+	padding: 1rem;
+	text-decoration: none;
+	color: var(--texto-oscuro);
+	border-radius: 0;
+}
+
+.tarjeta-receta img {
+	width: 100%;
+	height: auto;
+	margin-bottom: 0.5rem;
+}
+
+.tarjeta-receta:hover {
+	background-color: var(--rosa-pusheen);
+}
+
+.audio-cocina {
+	margin-bottom: 2rem;
+	text-align: center;
+}
+
+.audio-cocina h2 {
+	margin-bottom: 1rem;
+}
+
+.detalle-recetas {
+	display: flex;
+	flex-direction: column;
+	gap: 1.5rem;
+}
+
+.receta {
+	background-color: rgb(254, 242, 230);
+	padding: 1.5rem;
+	border-radius: 0;
+}
+
+.receta h3 {
+	margin-bottom: 0.8rem;
+}
+
+.receta h4 {
+	margin-top: 0.8rem;
+	margin-bottom: 0.4rem;
+	color: var(--acento);
+}
+
+.receta ul,
+.receta ol {
+	margin-left: 1.2rem;
+	margin-bottom: 0.5rem;
+}
+
+@media screen and (max-width: 48rem) {
+	.menu-principal ul {
+		flex-direction: column;
+	}
+	.tarjeta-receta {
+		flex-basis: 100%;
+	}
+}

@@ -1,0 +1,267 @@
+.menu-principal ul::after {
+	content: "";
+	display: block;
+	clear: both;
+}
+
+.menu-principal li {
+	float: left;
+	width: 20%;
+}
+
+.contenedor-float {
+	background-color: var(--crema-fondo);
+	background-image: url(../images/patron-lateral.png);
+	background-repeat: repeat;
+	padding: 2rem 0;
+}
+
+.fila-principal {
+	max-width: 60rem;
+	margin: 0 auto;
+}
+
+.fila-principal::after {
+	content: "";
+	display: block;
+	clear: both;
+}
+
+.centro-contenido {
+	float: left;
+	width: 63%;	
+}
+
+.centro-contenido::after {
+	content: "";
+	display: block;
+	clear: both;
+}
+
+.formulario-pusheen {
+	width: 100%;
+}
+
+.formulario-pusheen::after {
+	content: "";
+	display: block;
+	clear: both;
+}
+
+.contenido1 {
+	float: left;
+	width: calc(50% - 0.75rem);
+	margin-right: 1.5rem;
+}
+
+.contenido2 {
+	float: left;
+	width: calc(50% - 0.75rem);
+}
+
+.contenido-lateral {
+	float: left;
+	width: 32%;
+	margin-left: 1.5rem;
+	background-color: rgb(254, 242, 230);
+	border-radius: 0;
+}
+
+.contenido1,
+.contenido2,
+.contenido-lateral {
+	padding: 1rem;
+}
+
+.contenido1,
+.contenido2 {
+	background-color: rgb(254, 242, 230);
+	border-radius: 0;
+}
+
+.contenido1 p {
+	margin-bottom: 0.8rem;
+}
+
+.personaje {
+	overflow: hidden;
+	margin-bottom: 1.2rem;
+	padding-bottom: 0.8rem;
+	border-bottom: 0.0625rem dashed var(--gris-pusheen);
+}
+
+.personaje img {
+	float: left;
+	width: 5.5rem;
+	height: auto;
+	margin-right: 1rem;
+}
+
+.personaje h3 {
+	margin-bottom: 0.3rem;
+	text-decoration: underline;
+}
+
+.personaje p {
+	margin: 0;
+	font-size: 0.95rem;
+}
+
+.lista-redes {
+	list-style: none;
+}
+
+.lista-redes > li {
+	font-weight: bold;
+	margin-bottom: 0.8rem;
+}
+
+.lista-redes ul {
+	list-style: none;
+	margin-top: 0.3rem;
+	margin-left: 1rem;
+	font-weight: normal;
+}
+
+.lista-redes a {
+	color: var(--acento);
+	text-decoration: underline;
+}
+
+.lista-redes a:hover {
+	text-decoration: none;
+}
+
+.glosario {
+	margin-top: 1rem;
+}
+
+.glosario dt {
+	font-weight: bold;
+	color: var(--acento);
+}
+
+.glosario dd {
+	margin: 0 0 0.6rem 0;
+	font-size: 0.9rem;
+}
+
+.nota-pie {
+	font-size: 0.8rem;
+	color: var(--gris-pusheen);
+	margin-top: 1rem;
+}
+
+.ascii-pusheen {
+	font-family: monospace;
+	background-color: #fff;
+	padding: 0.5rem;
+	border-radius: 0.3rem;
+	text-align: center;
+	margin-top: 1rem;
+	white-space: pre;
+}
+
+@media screen and (max-width: 48rem) {
+	.menu-principal li {
+		float: none;
+		width: 100%;
+	}
+	.centro-contenido,
+	.contenido1,
+	.contenido2,
+	.contenido-lateral {
+		float: none;
+		width: 100%;
+		margin-right: 0;
+		margin-left: 0;
+	}
+}
+
+.formulario-pusheen fieldset {
+	border: 0.15rem solid var(--acento);
+	border-radius: 0.5rem;
+	padding: 1rem;
+	margin-bottom: 1rem;
+}
+
+.formulario-pusheen legend {
+	font-weight: bold;
+	padding: 0 0.5rem;
+	color: var(--acento);
+}
+
+.formulario-pusheen p {
+	margin-bottom: 0.6rem;
+}
+
+.formulario-pusheen label {
+	display: inline-block;
+	min-width: 11rem;
+}
+
+.formulario-pusheen input[type="text"],
+.formulario-pusheen input[type="number"],
+.formulario-pusheen input[type="password"] {
+	border: 0.0625rem solid var(--gris-pusheen);
+	border-radius: 0.3rem;
+	padding: 0.3rem;
+}
+
+.formulario-pusheen input:focus,
+.formulario-pusheen textarea:focus,
+.formulario-pusheen select:focus {
+	outline: none;
+	border-color: var(--acento);
+	box-shadow: 0 0 0.3rem var(--acento);
+}
+
+.formulario-pusheen input:required {
+	border-left: 0.25rem solid var(--acento);
+}
+
+.formulario-pusheen input:valid {
+	border-color: #3a8f3a;
+}
+
+.formulario-pusheen input:invalid {
+	border-color: #c0392b;
+}
+
+.formulario-pusheen input:not([type="radio"]):not([type="checkbox"]) {
+	font-size: 1rem;
+}
+
+.formulario-pusheen input[disabled] {
+	background-color: #eee;
+	color: #999;
+}
+
+.botones-formulario button {
+	padding: 0.5rem 1.2rem;
+	margin-right: 0.5rem;
+	border: none;
+	border-radius: 0.3rem;
+	background-color: var(--acento);
+	color: #fff;
+	cursor: pointer;
+}
+
+.botones-formulario button:hover {
+	background-color: var(--texto-oscuro);
+}
+
+.contenido1 h2,
+.contenido2 h2,
+.contenido-lateral h2 {
+	margin-bottom: 1rem;
+}
+
+.contenido1 h2 img,
+.contenido2 h2 img,
+.contenido-lateral h2 img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+	max-height: 4rem;
+}

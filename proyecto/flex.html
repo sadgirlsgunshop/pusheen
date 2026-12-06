@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pusheen Fans - Recipes</title>
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/flex.css">
+</head>
+<body>
+
+<header class="cabecera">
+	<img src="images/logo-pusheen.png" alt="Logo de Pusheen Fans" class="logo">
+	<h1>Pusheen Recipes</h1>
+	<p>Descubre recetas monisimas inspiradas en Pusheen, perfectas para sorprender con dulces y platillos llenos de personalidad.</p>
+</header>
+
+<nav class="menu-principal">
+	<ul>
+		<li><a href="float.html"><img src="images/boton-about.png" alt="About"></a></li>
+		<li><a href="absolute.html"><img src="images/boton-gallery.png" alt="Gallery"></a></li>
+		<li><a href="table.html"><img src="images/boton-merchandise.png" alt="Merchandise"></a></li>
+		<li><a href="flex.html" class="activo"><img src="images/boton-recipes.png" alt="Recipes"></a></li>
+		<li><a href="grid.html"><img src="images/boton-funzone.png" alt="Fun Zone"></a></li>
+	</ul>
+</nav>
+
+<main class="contenedor-flex">
+<div class="fila-principal">
+
+	<section class="indice-recetas">
+		<h2>Indice de recetas</h2>
+		<ul class="lista-categorias">
+			<li>Comida salada
+				<ul>
+					<li><a href="#receta1">Onigiri Pusheen de Halloween</a>
+						<ul><li>Arroz teñido de colores</li></ul>
+					</li>
+					<li><a href="#receta2">Rollitos de sushi Pusheen</a>
+						<ul><li>Arroz de sushi y alga nori</li></ul>
+					</li>
+				</ul>
+			</li>
+			<li>Postres
+				<ul>
+					<li><a href="#receta3">Macarons Pusheen</a>
+						<ul><li>Harina de almendra</li></ul>
+					</li>
+					<li><a href="#receta4">Donas Pusheen</a>
+						<ul><li>Chocolate blanco derretido</li></ul>
+					</li>
+					<li><a href="#receta5">Cake pops Pusheen</a>
+						<ul><li>Bizcocho de chocolate</li></ul>
+					</li>
+					<li><a href="#receta6">Pan relleno de crema de leche con forma de Pusheen</a>
+						<ul><li>Crema de leche y sesamo negro</li></ul>
+					</li>
+				</ul>
+			</li>
+			<li>Galletas
+				<ul>
+					<li><a href="#receta7">Galletas de azucar Pusheen</a>
+						<ul><li>Glaseado real</li></ul>
+					</li>
+					<li><a href="#receta8">Galletas Pusheen con decoracion de cupcake</a>
+						<ul><li>Buttercream y sprinkles</li></ul>
+					</li>
+					<li><a href="#receta9">Galletas navideñas Pusheen</a>
+						<ul><li>Glaseado de colores</li></ul>
+					</li>
+				</ul>
+			</li>
+		</ul>
+	</section>
+
+	<section class="galeria-recetas">
+		<div class="fila-recetas">
+			<a href="#receta1" class="tarjeta-receta">
+				<img src="images/recipes/bento.png" alt="Onigiri Pusheen de Halloween">
+				<p>Onigiri con forma de dulce de Halloween y de Frankenstein</p>
+			</a>
+			<a href="#receta2" class="tarjeta-receta">
+				<img src="images/recipes/sushi.png" alt="Rollitos de sushi Pusheen">
+				<p>Rollitos de sushi con orejitas y carita de Pusheen</p>
+			</a>
+			<a href="#receta3" class="tarjeta-receta">
+				<img src="images/recipes/macarons.png" alt="Macarons Pusheen">
+				<p>Delicados macarons con la carita de Pusheen</p>
+			</a>
+			<a href="#receta4" class="tarjeta-receta">
+				<img src="images/recipes/donuts.png" alt="Donas Pusheen">
+				<p>Donas esponjosas disfrazadas de Pusheen</p>
+			</a>
+			<a href="#receta5" class="tarjeta-receta">
+				<img src="images/recipes/cake-pops.png" alt="Cake pops Pusheen">
+				<p>Bolitas de bizcocho con forma de cabeza de Pusheen</p>
+			</a>
+			<a href="#receta6" class="tarjeta-receta">
+				<img src="images/recipes/toast.png" alt="Pan relleno de crema de leche con forma de Pusheen">
+				<p>Pan dulce relleno de crema con la silueta de Pusheen</p>
+			</a>
+			<a href="#receta7" class="tarjeta-receta">
+				<img src="images/recipes/cookies.png" alt="Galletas de azucar Pusheen">
+				<p>Clasicas galletas de mantequilla decoradas como Pusheen</p>
+			</a>
+			<a href="#receta8" class="tarjeta-receta">
+				<img src="images/recipes/cupcake-cookie.png" alt="Galletas Pusheen con decoracion de cupcake">
+				<p>Galletas decoradas simulando un cupcake de Pusheen</p>
+			</a>
+			<a href="#receta9" class="tarjeta-receta">
+				<img src="images/recipes/holiday-cookie.png" alt="Galletas navideñas Pusheen">
+				<p>Galletas navideñas con sueter de Pusheen</p>
+			</a>
+		</div>
+	</section>
+
+	<section class="audio-cocina">
+		<audio controls autoplay muted loop preload="auto">
+			<source src="audio/schoolday7.mp3" type="audio/mpeg">
+			Tu navegador no soporta el elemento de audio.
+		</audio>
+
+		<video controls autoplay muted loop preload="auto" poster="images/recipes/video-poster.png" width="400" height="300">
+	        <source src="videos/pusheen_recipes.mp4" type="video/mp4">
+	        Tu navegador no soporta el elemento de video.
+        </video>
+	</section>
+
+	<section class="detalle-recetas">
+
+		<section id="receta1" class="receta">
+			<h3>Onigiri Pusheen de Halloween</h3>
+			<h4>Ingredientes</h4>
+			<ul>
+				<li>Arroz blanco cocido, arroz teñido de amarillo, de naranja y de verde (unos 70g de cada color)</li>
+				<li>Alga nori</li>
+				<li>Fideo crudo tipo spaghetti para los bigotes</li>
+				<li>Rotulador alimentario negro</li>
+			</ul>
+			<h4>Pasos</h4>
+			<ol>
+				<li>Recortar la nori en forma de ojos, boca y bigotes con un perforador o con tijeras</li>
+				<li>Rellenar el molde de onigiri con capas de arroz de distintos colores y prensar bien</li>
+				<li>Desmoldar y dar forma de cabeza de gato marcando las orejas con los dedos</li>
+				<li>Formar patitas pequeñas con el arroz sobrante de cada color</li>
+				<li>Colocar con pinzas los ojos, la boca y los bigotes de nori, y pegar las patitas</li>
+			</ol>
+		</section>
+
+		<section id="receta2" class="receta">
+			<h3>Rollitos de sushi Pusheen</h3>
+			<h4>Ingredientes</h4>
+			<ul>
+				<li>Unos 450g de arroz de sushi cocido</li>
+				<li>2 a 3 laminas de alga nori</li>
+				<li>Una pizca de carbon vegetal en polvo para teñir parte del arroz de gris</li>
+				<li>Relleno al gusto (pepino, salmon, queso crema)</li>
+			</ul>
+			<h4>Pasos</h4>
+			<ol>
+				<li>Recortar la nori en tiras y perforar con el molde de cara de gato para sacar ojos, bigotes y boca</li>
+				<li>Teñir una parte del arroz de gris con el carbon vegetal</li>
+				<li>Extender el arroz gris y luego el blanco sobre la nori, añadir el relleno y enrollar con la esterilla de bambu</li>
+				<li>Cortar el rollo en trozos y formar orejitas con el arroz gris sobrante</li>
+				<li>Decorar cada trozo con los ojos, bigotes y boca de nori</li>
+			</ol>
+		</section>
+
+		<section id="receta3" class="receta">
+			<h3>Macarons Pusheen</h3>
+			<h4>Ingredientes</h4>
+			<ul>
+				<li>3 claras de huevo, 60 ml de azucar</li>
+				<li>270 ml de harina de almendra, 360 ml de azucar glas</li>
+				<li>15 ml de agua, colorantes (rosa, verde, morado, gris, beige)</li>
+				<li>Relleno de buttercream</li>
+			</ul>
+			<h4>Pasos</h4>
+			<ol>
+				<li>Tamizar la harina de almendra con el azucar glas</li>
+				<li>Montar las claras con el azucar hasta que queden firmes y brillantes</li>
+				<li>Mezclar con la harina de almendra con movimientos envolventes y dividir en varios colores</li>
+				<li>Formar montoncitos con manga pastelera y dejar secar media hora antes de hornear</li>
+				<li>Hornear unos 12 minutos, dejar enfriar, decorar la cara y rellenar con buttercream</li>
+			</ol>
+		</section>
+
+		<section id="receta4" class="receta">
+			<h3>Donas Pusheen</h3>
+			<h4>Ingredientes</h4>
+			<ul>
+				<li>240 ml de harina, 180 ml de harina de reposteria, 7 ml de levadura, 1 ml de sal</li>
+				<li>120 ml de mantequilla derretida, 160 ml de azucar, 2 huevos, 5 ml de vainilla, 180 ml de leche</li>
+				<li>36 almendras, 570g de chocolate blanco, colorante negro, 55g de chocolate rosa, 18 cereales tipo Cheerios</li>
+			</ul>
+			<h4>Pasos</h4>
+			<ol>
+				<li>Mezclar los ingredientes secos y, aparte, batir la mantequilla con el azucar, los huevos y la vainilla</li>
+				<li>Combinar todo con la leche y verter la masa en los moldes de dona</li>
+				<li>Hornear unos 10 a 12 minutos y dejar enfriar</li>
+				<li>Derretir el chocolate blanco, teñirlo de gris y usarlo para pegar las almendras como orejas y cubrir la cara</li>
+				<li>Dibujar los ojos, la boca y los bigotes con chocolate mas oscuro, y pegar los Cheerios bañados en chocolate rosa como patitas</li>
+			</ol>
+		</section>
+
+		<section id="receta5" class="receta">
+			<h3>Cake pops Pusheen</h3>
+			<h4>Ingredientes</h4>
+			<ul>
+				<li>370g de bizcocho de chocolate desmenuzado</li>
+				<li>140g de chocolate blanco derretido, 70 ml de nata caliente</li>
+				<li>300g de chocolate gris para fundir, chocolate negro derretido</li>
+				<li>Palos de piruleta, sprinkles de corazon opcionales</li>
+			</ul>
+			<h4>Pasos</h4>
+			<ol>
+				<li>Mezclar el bizcocho desmenuzado con el chocolate blanco y la nata, formar bolitas</li>
+				<li>Enfriar y dar forma de cabeza de Pusheen</li>
+				<li>Insertar el palo con un poco de chocolate gris y volver a enfriar</li>
+				<li>Bañar cada cake pop en el chocolate gris derretido y dejar endurecer</li>
+				<li>Dibujar los detalles de la cara con chocolate negro</li>
+			</ol>
+		</section>
+
+		<section id="receta6" class="receta">
+			<h3>Pan relleno de crema de leche con forma de Pusheen</h3>
+			<h4>Ingredientes</h4>
+			<ul>
+				<li>100 ml de leche</li>
+				<li>80 ml de nata para montar</li>
+				<li>Pasta de sesamo negro al gusto, azucar al gusto</li>
+				<li>Pan de molde, chocolate derretido</li>
+			</ul>
+			<h4>Pasos</h4>
+			<ol>
+				<li>Calentar la leche con la pasta de sesamo hasta disolverla</li>
+				<li>Añadir la nata y cocinar removiendo unos 15 minutos hasta que espese</li>
+				<li>Dejar enfriar y reposar en la nevera toda la noche</li>
+				<li>Recortar el pan con la silueta de Pusheen y rellenarlo con la crema</li>
+				<li>Dibujar la cara con chocolate derretido y un palillo</li>
+			</ol>
+		</section>
+
+		<section id="receta7" class="receta">
+			<h3>Galletas de azucar Pusheen</h3>
+			<h4>Ingredientes</h4>
+			<ul>
+				<li>240 ml de mantequilla, 240 ml de azucar, 2 huevos</li>
+				<li>2.5 ml de esencia de vainilla, 2.5 ml de esencia de almendra</li>
+				<li>770 ml de harina, 2.5 ml de bicarbonato, 2.5 ml de levadura, 2.5 ml de sal</li>
+				<li>Glaseado real para decorar</li>
+			</ul>
+			<h4>Pasos</h4>
+			<ol>
+				<li>Batir la mantequilla con el azucar, los huevos y las esencias hasta que quede cremoso</li>
+				<li>Mezclar aparte la harina con el bicarbonato, la levadura y la sal, e incorporar poco a poco</li>
+				<li>Enfriar la masa 2 horas, estirarla y cortar las formas</li>
+				<li>Hornear a 200°C de 4 a 6 minutos y dejar enfriar</li>
+				<li>Decorar con el glaseado dibujando orejas, bigotes y rayas</li>
+			</ol>
+		</section>
+
+		<section id="receta8" class="receta">
+			<h3>Galletas Pusheen con decoracion de cupcake</h3>
+			<h4>Ingredientes</h4>
+			<ul>
+				<li>625g de harina, 400g de azucar, 4 huevos, 340g de mantequilla</li>
+				<li>10 ml de levadura, 5 ml de vainilla, 5 ml de sal</li>
+				<li>Glaseado tipo buttercream, colorante gris, sprinkles</li>
+			</ul>
+			<h4>Pasos</h4>
+			<ol>
+				<li>Batir la mantequilla con el azucar, los huevos y la vainilla</li>
+				<li>Incorporar el resto de ingredientes secos y enfriar la masa una hora</li>
+				<li>Cortar con el molde y hornear unos 6 minutos, dejar enfriar</li>
+				<li>Decorar con buttercream teñido de gris marcando los rasgos de Pusheen</li>
+				<li>Simular la base de un cupcake con la manga pastelera y terminar con sprinkles</li>
+			</ol>
+		</section>
+
+		<section id="receta9" class="receta">
+			<h3>Galletas navideñas Pusheen</h3>
+			<h4>Ingredientes</h4>
+			<ul>
+				<li>Masa de galleta (misma base que la receta de galletas de azucar)</li>
+				<li>Cacao en polvo o colorante marron para teñir la masa</li>
+				<li>Glaseado real en blanco, rojo, verde y marron</li>
+			</ul>
+			<h4>Pasos</h4>
+			<ol>
+				<li>Teñir la masa de marron y enfriar 2 horas</li>
+				<li>Estirar la masa y cortar la silueta de Pusheen con una plantilla</li>
+				<li>Hornear a 200°C de 4 a 6 minutos y dejar enfriar</li>
+				<li>Decorar con una primera capa de glaseado y dejar secar</li>
+				<li>Añadir los detalles de un sueter navideño con los otros colores de glaseado</li>
+			</ol>
+		</section>
+
+	</section>
+
+</div>
+</main>
+
+<div class="mascota-fija" aria-hidden="true">
+	<img src="images/mascota.png" alt="">
+</div>
+
+<footer class="pie">
+	<p>Stella But-Gusaima | Grupo 1 DAW Semi | &copy; 2026</p>
+</footer>
+
+</body>
+</html>

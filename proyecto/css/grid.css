@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Englebert&display=swap');
+
+@font-face {
+  font-family: 'Unkempt';
+  src: url('../fonts/Unkempt-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.cabecera h1 {
+  font-family: 'Unkempt', cursive;
+}
+
+.menu ul {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  list-style: none;
+  background-color: var(--rosa-pusheen);
+}
+
+.menu li {
+  text-align: center;
+}
+
+.menu a {
+  display: block;
+  padding: 0.5rem;
+}
+
+.menu a img {
+  height: 3rem;
+  width: auto;
+  margin: 0 auto;
+  display: block;
+}
+
+.menu a:hover,
+.menu a.activo {
+  background-color: var(--acento);
+}
+
+.grid-principal {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  padding: 2rem;
+  max-width: 70rem;
+  margin: 0 auto;
+}
+
+.grid-principal section {
+  background-color: var(--crema-fondo);
+  border: 2px solid var(--gris-pusheen);
+  border-radius: 1rem;
+  padding: 1rem;
+  text-align: center;
+}
+
+.grid-principal img {
+  width: 100%;
+  max-width: 18rem;
+  height: 18rem;
+  object-fit: cover;
+  border-radius: 0.8rem;
+}
+
+.grid-principal h2 {
+  font-family: 'Englebert', cursive;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  color: var(--acento);
+}
+
+.multimedia-extra {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.multimedia-extra h2 {
+  font-family: 'Mystery Quest', cursive;
+  color: hsl(330, 55%, 60%);
+}
+
+.multimedia-extra iframe {
+  width: 100%;
+  max-width: 400px;
+  height: 225px;
+  border: none;
+  border-radius: 0.8rem;
+}
+
+.pie {
+  text-align: center;
+  padding: 1rem;
+  background-color: var(--rosa-pusheen);
+  color: var(--texto-oscuro);
+}
